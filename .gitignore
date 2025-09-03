@@ -16,3 +16,40 @@ song_split/
 
 weights_album_split/
 
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+.nox/
+
+# Claude Code settings  
+.claude/*
+
+# Virtual environments
+venv/
+env/
+.env
+.venv/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python compiled files
+*.pyc
+*.pyo
+*.pyd
+
